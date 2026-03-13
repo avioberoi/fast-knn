@@ -1,0 +1,5 @@
+*.sbatch
+__pycache__/
+plots/slurm_*.out
+plots/slurm_*.err
+plots/*.py
